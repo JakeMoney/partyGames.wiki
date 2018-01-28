@@ -18,7 +18,8 @@ Technologies:
 
 
 ## Group
-| Name | Github username | Email
+| Name | Github username | Email |
+| --- | --- | --- |
 | Matt Pope | UnknownGuardian | x
 
 
