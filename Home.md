@@ -7,11 +7,17 @@ Misc. ideas
 Something with swip.js
 
 Technologies:
+
 -angular
+
 -node js with express
+
 -web sockets
 
+
 ## Why an app like this?
+
+There are just a few games that are online and available to play on your phone as a group. We want to expand that collection so we can have fun with even more friends without needing to buy a bunch of board games.
 
 ## Similar services
 [Jackbox.tv](https://jackbox.tv/)
@@ -20,8 +26,9 @@ Technologies:
 ## Group
 | Name | Github username | Email |
 | --- | --- | --- |
-| Matt Pope | UnknownGuardian | x
-
+| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
+| Ji Hoon Park | [parkji03](https://github.com/parkji03) | x |
+| Brian Petersen | [brian-petersen](https://github.com/brian-petersen) | x |
 
 ## Team Deliverables
 
