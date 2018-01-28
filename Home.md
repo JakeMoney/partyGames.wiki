@@ -4,3 +4,8 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 
 Misc. ideas
 Something with swip.js
+
+Technologies:
+-angular
+-node js with express
+-web sockets
