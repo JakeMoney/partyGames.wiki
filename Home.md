@@ -14,7 +14,20 @@ Technologies:
 ## Why an app like this?
 
 ## Similar services
+[Jackbox.tv](https://jackbox.tv/)
+
 
 ## Group
+| Name | Github username | Email
+| Matt Pope | UnknownGuardian | x
 
-##Team Deliverables
+
+## Team Deliverables
+
+1. Organization Chart
+2. Requirements Document
+3. PERT & Gantt Charts
+4. Architecture & Design Document
+5. Test Plan and Specification
+6. Code Review Performed
+7. Video Report of Project
