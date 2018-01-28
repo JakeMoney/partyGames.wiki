@@ -1,3 +1,4 @@
+##Proposal
 My idea is to create a type of party game where everyone can sign in on their phones and play together. In a sense, it will be similar to what JackBox does. We may be able to implement more than 1 game, depending on the depth/complexity of the games we wish to add.
 
 One of the games we have in mind is Fishbowl. It's a game similar to taboo and charades. A group of people divide up into teams. Everyone submits names of famous people to the server. There are 3 rounds of play where teams take turns choosing a player to give clues to get their team to guess as many people names as possible within a time limit. Round one is like Taboo, players can say anything to get their team to guess the name except the name itself. Round two players can only describe the person with one word. Round three is charades - no talking, only actions. A round is over when all of the names have been guessed between all of the teams. The winner is the team whose total score from all rounds is the highest. This game is a lot of fun and would be really easy to implement in a Jackbox style game.
@@ -9,3 +10,11 @@ Technologies:
 -angular
 -node js with express
 -web sockets
+
+##Why an app like this?
+
+##Similar services
+
+##Group
+
+##Team Deliverables
