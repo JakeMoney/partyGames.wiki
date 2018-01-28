@@ -26,9 +26,12 @@ There are just a few games that are online and available to play on your phone a
 ## Group
 | Name | Github username | Email |
 | --- | --- | --- |
-| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
-| Ji Hoon Park | [parkji03](https://github.com/parkji03) | x |
 | Brian Petersen | [brian-petersen](https://github.com/brian-petersen) | x |
+| Ji Hoon Park | [parkji03](https://github.com/parkji03) | x |
+| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
+| Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | x |
+| Nick Dickson | [dickson-nick](https://github.com/dickson-nick) | nick_dickson@byu.edu |
+
 
 ## Team Deliverables
 
