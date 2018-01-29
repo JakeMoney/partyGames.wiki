@@ -26,14 +26,14 @@ There are just a few games that are online and available to play on your phone a
 ## Group
 | Name | Github username | Email |
 | --- | --- | --- |
-| Brian Petersen | [brian-petersen](https://github.com/brian-petersen) | x |
-| Ji Hoon Park | [parkji03](https://github.com/parkji03) | x |
-| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
-| Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | x |
+| Brian Petersen | [brian-petersen](https://github.com/brian-petersen) | skiwalk3r@gmail.com |
+| Ji Hoon Park | [parkji03](https://github.com/parkji03) | jihoonpark4829@gmail.com |
+| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | matt@profusiondev.net |
+| Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | michaelpratt28@gmail.com |
 | Nick Dickson | [dickson-nick](https://github.com/dickson-nick) | nick_dickson@byu.edu |
 | Jacob carter | [JakeMoney](https://github.com/JakeMoney) | jacobcarter.xc@gmail.com |
 | Bob McFadden | [Windshire](https://github.com/windshire) | bobm@byu.net|
-| Will Keele | [] | william.keel103@gmail.com |
+| Will Keele | [ironslacker](https://github.com/ironslacker) | william.keel103@gmail.com |
 | Kevin Lew | [klew91](https://github.com/klew91) | klew91@gmail.com |
 
 ## Team Deliverables
