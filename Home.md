@@ -31,7 +31,7 @@ There are just a few games that are online and available to play on your phone a
 | Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
 | Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | x |
 | Nick Dickson | [dickson-nick](https://github.com/dickson-nick) | nick_dickson@byu.edu |
-| Jacob carter | [ | jacobcarter.xc@gmail.com |
+| Jacob carter | [JakeMoney] | jacobcarter.xc@gmail.com |
 
 
 ## Team Deliverables
