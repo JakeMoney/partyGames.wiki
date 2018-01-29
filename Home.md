@@ -28,7 +28,7 @@ There are just a few games that are online and available to play on your phone a
 | --- | --- | --- |
 | Brian Petersen | [brian-petersen](https://github.com/brian-petersen) | skiwalk3r@gmail.com |
 | Ji Hoon Park | [parkji03](https://github.com/parkji03) | jihoonpark4829@gmail.com |
-| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | matt@profusiondev.net |
+| Matt Pope | [UnknownGuardian](https://github.com/UnknownGuardian) | x |
 | Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | michaelpratt28@gmail.com |
 | Nick Dickson | [dickson-nick](https://github.com/dickson-nick) | nick_dickson@byu.edu |
 | Jacob carter | [JakeMoney](https://github.com/JakeMoney) | jacobcarter.xc@gmail.com |
