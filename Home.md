@@ -32,7 +32,9 @@ There are just a few games that are online and available to play on your phone a
 | Michael Pratt | [michaelpratt28](https://github.com/michaelpratt28) | x |
 | Nick Dickson | [dickson-nick](https://github.com/dickson-nick) | nick_dickson@byu.edu |
 | Jacob carter | [JakeMoney](https://github.com/JakeMoney) | jacobcarter.xc@gmail.com |
-
+| Bob McFadden | [Windshire](https://github.com/windshire) | bobm@byu.net|
+| Will Keele | [] | william.keel103@gmail.com |
+| Kevin Lew | [klew91](https://github.com/klew91) | klew91@gmail.com |
 
 ## Team Deliverables
 
