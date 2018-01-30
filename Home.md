@@ -34,7 +34,8 @@ There are just a few games that are online and available to play on your phone a
 | Jacob carter | [JakeMoney](https://github.com/JakeMoney) | jacobcarter.xc@gmail.com |
 | Bob McFadden | [Windshire](https://github.com/windshire) | bobm@byu.net|
 | Will Keele | [ironslacker](https://github.com/ironslacker) | william.keel103@gmail.com |
-| Kevin Lew | [klew91](https://github.com/klew91) | klew91@gmail.com |
+| Kevin Lew | [klew91](https://github.com/klew91) ||
+
 
 ## Team Deliverables
 
