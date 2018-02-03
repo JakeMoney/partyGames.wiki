@@ -37,7 +37,8 @@ There are just a few games that are online and available to play on your phone a
 | Kevin Lew | [klew91](https://github.com/klew91) ||
 
 ## Organization Chart
-![Organization Chart](https://i.imgur.com/GhxVk9v.png)
+[![Organization Chart](https://i.imgur.com/GhxVk9v.png)](https://i.imgur.com/GhxVk9v.png)
+
 
 
 ## Team Deliverables
