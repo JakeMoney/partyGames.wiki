@@ -36,10 +36,6 @@ There are just a few games that are online and available to play on your phone a
 | Will Keele | [ironslacker](https://github.com/ironslacker) | william.keel103@gmail.com |
 | Kevin Lew | [klew91](https://github.com/klew91) ||
 
-## Organization Chart
-[![Organization Chart](https://i.imgur.com/GhxVk9v.png)](https://i.imgur.com/GhxVk9v.png)
-
-
 
 ## Team Deliverables
 
@@ -50,3 +46,6 @@ There are just a few games that are online and available to play on your phone a
 5. Test Plan and Specification
 6. Code Review Performed
 7. Video Report of Project
+
+## Organization Chart
+[![Organization Chart](https://i.imgur.com/GhxVk9v.png)](https://i.imgur.com/GhxVk9v.png)
