@@ -1,1 +1,1 @@
-![Organization Chart](https://i.imgur.com/GhxVk9v.png)
+[![Organization Chart](https://i.imgur.com/GhxVk9v.png)](https://i.imgur.com/GhxVk9v.png)
