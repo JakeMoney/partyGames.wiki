@@ -43,7 +43,7 @@ There are just a few games that are online and available to play on your phone a
 
 ## Team Deliverables
 
-1. Organization Chart
+1. [Organization Chart](https://github.com/JakeMoney/partyGames/wiki/Organization-Chart)
 2. Requirements Document
 3. PERT & Gantt Charts
 4. Architecture & Design Document
