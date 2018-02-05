@@ -28,8 +28,10 @@
 - Backend development
 - Focus on server/client communication using websockets/long polling
 ### Matt Pope
-- Server setup and admin
-- Database setup and creation
+- Purchase domain, configure DNS
+- Purchase and configure server
+- Configure database and schema
+- Work with Back-end Developers to create queries
 
 ### Quality Assurance
 ## Bob McFadden
