@@ -43,11 +43,14 @@
 - Create test cases that will lead to the elimination of bugs and create a more robust system.
 
 # Project Deliverables
+## Led by Project Manager
 1. Publicly accessible wiki
 2. Team organization chart
 3. Project requirements document
+## Led by Chief Architect
 4. PERT and Gantt charts
 5. Architecture and design document
+## Led by Quality Assurance
 6. Test plan and specification
 7. Code review
 8. Video report of project
