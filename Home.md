@@ -46,6 +46,3 @@ There are just a few games that are online and available to play on your phone a
 5. Test Plan and Specification
 6. Code Review Performed
 7. Video Report of Project
-
-## Organization Chart
-[![Organization Chart](https://i.imgur.com/GhxVk9v.png)](https://i.imgur.com/GhxVk9v.png)
