@@ -33,14 +33,14 @@
 - Configure database and schema
 - Work with Back-end Developers to create queries
 
-### Quality Assurance
-## Bob McFadden
+## Quality Assurance
+### Bob McFadden
 - Work in combination with others where requested.
 - Understand how system is supposed to link together.
 - Help with organizational aspects when asked.
 - Draw up charts when asked for assistance.
-## Nick Dickson
-- Maintaning high quality in line with that set forth by the chief architect.
+### Nick Dickson
+- Maintaining high quality in line with that set forth by the chief architect.
 - Have a strong understanding of how the system operates.
 - Create test cases that will lead to the elimination of bugs and create a more robust system.
 
