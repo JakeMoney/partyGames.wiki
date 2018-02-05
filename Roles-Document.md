@@ -49,4 +49,5 @@
 - Deliverable 4 (PERT/Gantt)
 - Deliverable 5 (arch & design)
 - Deliverable 6 (test/SQA)
+- Deliverable 7 (Code Review)
 - Deliverable 8 (video report)
