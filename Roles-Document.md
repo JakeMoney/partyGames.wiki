@@ -43,11 +43,11 @@
 - Create test cases that will lead to the elimination of bugs and create a more robust system.
 
 # Project Deliverables
-- Deliverable 1 (Wiki setup)
-- Deliverable 2 (org chart)
-- Deliverable 3 (requirements)
-- Deliverable 4 (PERT/Gantt)
-- Deliverable 5 (arch & design)
-- Deliverable 6 (test/SQA)
-- Deliverable 7 (Code Review)
-- Deliverable 8 (video report)
+1. Publicly accessible wiki
+2. Team organization chart
+3. Project requirements document
+4. PERT and Gantt charts
+5. Architecture and design document
+6. Test plan and specification
+7. Code review
+8. Video report of project
