@@ -42,7 +42,7 @@ There are just a few games that are online and available to play on your phone a
 1. [Organization Chart](https://github.com/JakeMoney/partyGames/wiki/Organization-Chart)
 2. [Requirements Document](https://github.com/JakeMoney/partyGames/wiki/Requirements)
 3. [PERT & Gantt Charts](https://github.com/JakeMoney/partyGames/wiki/PERT-Chart)
-4. Architecture & Design Document
+4. [Architecture & Design Document](https://github.com/JakeMoney/partyGames/wiki/Architecture-and-Design)
 5. Test Plan and Specification
 6. Code Review Performed
 7. Video Report of Project
