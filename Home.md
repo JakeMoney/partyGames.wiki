@@ -43,6 +43,6 @@ There are just a few games that are online and available to play on your phone a
 2. [Requirements Document](https://github.com/JakeMoney/partyGames/wiki/Requirements)
 3. [PERT & Gantt Charts](https://github.com/JakeMoney/partyGames/wiki/PERT-Chart)
 4. [Architecture & Design Document](https://github.com/JakeMoney/partyGames/wiki/Architecture-and-Design)
-5. Test Plan and Specification
+5. [Test Plan and Specification](https://github.com/JakeMoney/partyGames/wiki/Test-Plan-and-Specification-Link)
 6. Code Review Performed
 7. Video Report of Project
