@@ -45,4 +45,4 @@ There are just a few games that are online and available to play on your phone a
 4. [Architecture & Design Document](https://github.com/JakeMoney/partyGames/wiki/Architecture-and-Design)
 5. [Test Plan and Specification](https://github.com/JakeMoney/partyGames/wiki/Test-Plan-and-Specification-Link)
 6. Code Review Performed
-7. Video Report of Project
+7. [Video Report of Project](https://drive.google.com/open?id=1N2DElcYoTljZi--3ebno-wetdS558z-h)
